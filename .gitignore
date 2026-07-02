@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Données (trop volumineuses pour git — voir README pour les télécharger)
+artists.csv
+dates_artists.csv
+
+# Environnements virtuels
+venv/
+env/
